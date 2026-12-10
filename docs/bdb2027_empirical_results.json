@@ -1,0 +1,340 @@
+{
+  "mnar_audit": {
+    "n_total_prospects": 510,
+    "overall_missing_3cone_pct": 64.7,
+    "overall_missing_shuttle_pct": 60.6,
+    "overall_missing_forty_pct": 16.9,
+    "top64_missing_3cone_pct": 65.3,
+    "top64_missing_shuttle_pct": 64.3,
+    "mid_missing_3cone_pct": 66.7,
+    "late_udfa_missing_3cone_pct": 63.0
+  },
+  "n_tracking_frames": 431094,
+  "n_valid_drill_attempts": 6287,
+  "n_modeled_prospects": 510,
+  "n_rescued_3cone_skippers": 330,
+  "n_player_plays": 301707,
+  "sunday_bridge_corr_r": 0.2497,
+  "q4_minus_q1_nfl_z_uplift": 0.5805,
+  "estimand_A_total_transfer": {
+    "r2_partial_oof": 0.0,
+    "max_oof_clock_corr": 0.0599,
+    "effects": [
+      {
+        "feature": "Launch Burst Accel (0-0.9s)",
+        "theta": 0.087,
+        "se_hc3": 0.042,
+        "z": 2.073,
+        "p": 0.0382
+      },
+      {
+        "feature": "Peak Sensor Speed (10 Hz)",
+        "theta": 0.078,
+        "se_hc3": 0.0431,
+        "z": 1.809,
+        "p": 0.0705
+      },
+      {
+        "feature": "Eccentric Braking Decel",
+        "theta": 0.1133,
+        "se_hc3": 0.0558,
+        "z": 2.029,
+        "p": 0.0425
+      },
+      {
+        "feature": "Min Apex Turn Radius (yd)",
+        "theta": 0.0302,
+        "se_hc3": 0.0441,
+        "z": 0.686,
+        "p": 0.4927
+      },
+      {
+        "feature": "Peak Centripetal Cut Load",
+        "theta": -0.0392,
+        "se_hc3": 0.0413,
+        "z": -0.95,
+        "p": 0.3422
+      },
+      {
+        "feature": "Post-Apex Re-Accel Impulse",
+        "theta": 0.0063,
+        "se_hc3": 0.0496,
+        "z": 0.126,
+        "p": 0.8995
+      },
+      {
+        "feature": "Braking Efficiency Index (BEI)",
+        "theta": -0.0635,
+        "se_hc3": 0.0502,
+        "z": -1.266,
+        "p": 0.2054
+      },
+      {
+        "feature": "CoD Speed Retention Ratio",
+        "theta": -0.0254,
+        "se_hc3": 0.0395,
+        "z": -0.644,
+        "p": 0.5199
+      }
+    ]
+  },
+  "estimand_B_draft_market_alpha": {
+    "r2_partial_oof": 0.0,
+    "placebo_r2_oof": 0.0,
+    "max_oof_clock_corr": 0.058,
+    "effects": [
+      {
+        "feature": "Launch Burst Accel (0-0.9s)",
+        "theta": 0.0555,
+        "se_hc3": 0.0375,
+        "z": 1.481,
+        "p": 0.1386
+      },
+      {
+        "feature": "Peak Sensor Speed (10 Hz)",
+        "theta": 0.0541,
+        "se_hc3": 0.0364,
+        "z": 1.485,
+        "p": 0.1377
+      },
+      {
+        "feature": "Eccentric Braking Decel",
+        "theta": 0.0716,
+        "se_hc3": 0.0463,
+        "z": 1.547,
+        "p": 0.1219
+      },
+      {
+        "feature": "Min Apex Turn Radius (yd)",
+        "theta": 0.0179,
+        "se_hc3": 0.0374,
+        "z": 0.478,
+        "p": 0.633
+      },
+      {
+        "feature": "Peak Centripetal Cut Load",
+        "theta": -0.0088,
+        "se_hc3": 0.0332,
+        "z": -0.266,
+        "p": 0.7901
+      },
+      {
+        "feature": "Post-Apex Re-Accel Impulse",
+        "theta": -0.0171,
+        "se_hc3": 0.0442,
+        "z": -0.386,
+        "p": 0.6994
+      },
+      {
+        "feature": "Braking Efficiency Index (BEI)",
+        "theta": -0.0344,
+        "se_hc3": 0.046,
+        "z": -0.747,
+        "p": 0.4552
+      },
+      {
+        "feature": "CoD Speed Retention Ratio",
+        "theta": -0.0132,
+        "se_hc3": 0.0338,
+        "z": -0.389,
+        "p": 0.6971
+      }
+    ]
+  },
+  "top_hidden_gems": [
+    {
+      "nfl_id": 57240,
+      "display_name": "Mason McCormick",
+      "nfl_position": "G",
+      "college_name": "South Dakota State",
+      "draft_year": 2024,
+      "draft_overall_pick": 119.0,
+      "forty": 5.08,
+      "three_cone": 7.59,
+      "kva_z": 4.406458379876588,
+      "nfl_translation_z": 1.2016240427740932
+    },
+    {
+      "nfl_id": 57242,
+      "display_name": "A.J. Barner",
+      "nfl_position": "TE",
+      "college_name": "Michigan",
+      "draft_year": 2024,
+      "draft_overall_pick": 121.0,
+      "forty": NaN,
+      "three_cone": NaN,
+      "kva_z": 1.8061534466262787,
+      "nfl_translation_z": 1.7554490757238852
+    },
+    {
+      "nfl_id": 56042,
+      "display_name": "Puka Nacua",
+      "nfl_position": "WR",
+      "college_name": "Brigham Young",
+      "draft_year": 2023,
+      "draft_overall_pick": 177.0,
+      "forty": NaN,
+      "three_cone": NaN,
+      "kva_z": 0.5650880604004451,
+      "nfl_translation_z": 3.240624749411918
+    },
+    {
+      "nfl_id": 57357,
+      "display_name": "Matt Lee",
+      "nfl_position": "C",
+      "college_name": "Miami",
+      "draft_year": 2024,
+      "draft_overall_pick": 237.0,
+      "forty": 5.03,
+      "three_cone": NaN,
+      "kva_z": 2.1588309944066446,
+      "nfl_translation_z": 1.0344966663008055
+    },
+    {
+      "nfl_id": 57337,
+      "display_name": "Beaux Limmer",
+      "nfl_position": "C",
+      "college_name": "Arkansas",
+      "draft_year": 2024,
+      "draft_overall_pick": 217.0,
+      "forty": 5.22,
+      "three_cone": 7.47,
+      "kva_z": 1.5335731901474965,
+      "nfl_translation_z": 1.2928531623738815
+    },
+    {
+      "nfl_id": 57318,
+      "display_name": "Patrick McMorris",
+      "nfl_position": "SS",
+      "college_name": "California",
+      "draft_year": 2024,
+      "draft_overall_pick": 198.0,
+      "forty": NaN,
+      "three_cone": NaN,
+      "kva_z": 1.789869967448971,
+      "nfl_translation_z": 0.7633555841892138
+    },
+    {
+      "nfl_id": 57877,
+      "display_name": "Dwight McGlothern",
+      "nfl_position": "CB",
+      "college_name": "Arkansas",
+      "draft_year": 2024,
+      "draft_overall_pick": NaN,
+      "forty": 4.47,
+      "three_cone": NaN,
+      "kva_z": 2.0082141189592178,
+      "nfl_translation_z": 0.4677581347120504
+    },
+    {
+      "nfl_id": 57336,
+      "display_name": "Ryan Flournoy",
+      "nfl_position": "WR",
+      "college_name": "Southeast Missouri",
+      "draft_year": 2024,
+      "draft_overall_pick": 216.0,
+      "forty": 4.44,
+      "three_cone": NaN,
+      "kva_z": 1.9430910438185678,
+      "nfl_translation_z": 0.5227501011306014
+    },
+    {
+      "nfl_id": 56090,
+      "display_name": "Jovaughn Gwyn",
+      "nfl_position": "C",
+      "college_name": "South Carolina",
+      "draft_year": 2023,
+      "draft_overall_pick": 225.0,
+      "forty": 5.12,
+      "three_cone": 7.9,
+      "kva_z": 1.409373482578138,
+      "nfl_translation_z": 1.0357911725578843
+    },
+    {
+      "nfl_id": 57267,
+      "display_name": "Jarvis Brownlee",
+      "nfl_position": "CB",
+      "college_name": "Louisville",
+      "draft_year": 2024,
+      "draft_overall_pick": 146.0,
+      "forty": NaN,
+      "three_cone": NaN,
+      "kva_z": 1.4726522738848333,
+      "nfl_translation_z": 0.8959230908468722
+    }
+  ],
+  "top_stopwatch_traps": [
+    {
+      "nfl_id": 55887,
+      "display_name": "Jordan Addison",
+      "nfl_position": "WR",
+      "college_name": "Southern California",
+      "draft_year": 2023,
+      "draft_overall_pick": 23.0,
+      "forty": 4.49,
+      "three_cone": NaN,
+      "kva_z": -1.6692389003000836,
+      "nfl_translation_z": 1.4367400838414075
+    },
+    {
+      "nfl_id": 58239,
+      "display_name": "Jayden Higgins",
+      "nfl_position": "WR",
+      "college_name": "Iowa State",
+      "draft_year": 2025,
+      "draft_overall_pick": 34.0,
+      "forty": 4.47,
+      "three_cone": NaN,
+      "kva_z": -1.3943795961972174,
+      "nfl_translation_z": 0.5525884407886316
+    },
+    {
+      "nfl_id": 58232,
+      "display_name": "Maxwell Hairston",
+      "nfl_position": "CB",
+      "college_name": "Kentucky",
+      "draft_year": 2025,
+      "draft_overall_pick": 30.0,
+      "forty": 4.28,
+      "three_cone": NaN,
+      "kva_z": -0.9649594218123768,
+      "nfl_translation_z": -0.6201179844422791
+    },
+    {
+      "nfl_id": 57171,
+      "display_name": "Mike Sainristil",
+      "nfl_position": "CB",
+      "college_name": "Michigan",
+      "draft_year": 2024,
+      "draft_overall_pick": 50.0,
+      "forty": 4.47,
+      "three_cone": 6.99,
+      "kva_z": -0.8067855324186156,
+      "nfl_translation_z": 0.5542825700491649
+    },
+    {
+      "nfl_id": 57152,
+      "display_name": "Ricky Pearsall",
+      "nfl_position": "WR",
+      "college_name": "Florida",
+      "draft_year": 2024,
+      "draft_overall_pick": 31.0,
+      "forty": 4.41,
+      "three_cone": 6.64,
+      "kva_z": -0.7844103987651732,
+      "nfl_translation_z": 0.36899668347898784
+    },
+    {
+      "nfl_id": 57158,
+      "display_name": "Ja'Lynn Polk",
+      "nfl_position": "WR",
+      "college_name": "Washington",
+      "draft_year": 2024,
+      "draft_overall_pick": 37.0,
+      "forty": 4.52,
+      "three_cone": NaN,
+      "kva_z": -0.6294525140629693,
+      "nfl_translation_z": -1.268414925695769
+    }
+  ]
+}
